@@ -2,6 +2,79 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "2.2.2",
+      "version": "2.2.2",
+      "platforms": [
+        "ios"
+      ],
+      "body": {
+        "en": [
+          {
+            "type": "bullets",
+            "items": [
+              "When you stop playback or close a screen, music you were playing in apps like Music now resumes."
+            ]
+          }
+        ],
+        "ja": [
+          {
+            "type": "bullets",
+            "items": [
+              "再生を止めたり画面を閉じたりしたときに、ミュージックなどで流していた音楽の再生が戻るようになりました"
+            ]
+          }
+        ],
+        "zh-Hant": [
+          {
+            "type": "bullets",
+            "items": [
+              "停止播放或關閉畫面時，在「音樂」等 App 中播放的音樂現在會繼續播放了。"
+            ]
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "bullets",
+            "items": [
+              "停止播放或关闭页面时，在“音乐”等 App 中播放的音乐现在会继续播放了。"
+            ]
+          }
+        ],
+        "ko": [
+          {
+            "type": "bullets",
+            "items": [
+              "재생을 멈추거나 화면을 닫으면 음악 앱 등에서 듣던 음악이 다시 재생됩니다."
+            ]
+          }
+        ],
+        "es": [
+          {
+            "type": "bullets",
+            "items": [
+              "Al detener la reproducción o cerrar una pantalla, la música que estabas escuchando en apps como Música se reanuda."
+            ]
+          }
+        ],
+        "de": [
+          {
+            "type": "bullets",
+            "items": [
+              "Wenn du die Wiedergabe stoppst oder einen Bildschirm schließt, wird Musik, die du in Apps wie Musik gehört hast, fortgesetzt."
+            ]
+          }
+        ],
+        "fr": [
+          {
+            "type": "bullets",
+            "items": [
+              "Lorsque vous arrêtez la lecture ou fermez un écran, la musique que vous écoutiez dans des apps comme Musique reprend."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "2.2.1",
       "version": "2.2.1",
       "platforms": [
